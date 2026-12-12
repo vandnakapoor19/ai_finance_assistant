@@ -8,6 +8,7 @@ import { resetChatSession } from './services/specialistApi';
 import SidebarIcon from './services/SidebarIcon';
 import MessageText from './services/MessageText';
 import { concepts } from './services/concepts';
+import { createUuid } from './services/createUuid';
 import './App.css';
 
 const agents = [
@@ -103,7 +104,7 @@ function App() {
   setMessages((previous) => [
     ...previous,
     {
-      id: crypto.randomUUID(),
+      id: createUuid(),
       text,
       agent: agentName,
       role: 'user',
@@ -125,7 +126,7 @@ function App() {
     setMessages((previous) => [
       ...previous,
       {
-        id: crypto.randomUUID(),
+        id: createUuid(),
         text: answer,
         agent: agentName,
         role: 'assistant',

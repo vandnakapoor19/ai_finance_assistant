@@ -1,3 +1,5 @@
+import { createUuid } from './createUuid.ts';
+
 export type MarketQuote = { symbol: string; price: number; change_percent: number; data_as_of: string; fetched_at: string; stale: boolean; cache_status: string; warning?: string };
 export type GoalData = { projected_value: number; required_monthly_contribution: number; method: string; points: { month: number; value: number }[] };
 export type AgentResponse = {
@@ -14,13 +16,13 @@ let memorySessionId = '';
 export function chatSessionId() {
   if (memorySessionId) return memorySessionId;
   try { memorySessionId = sessionStorage.getItem('finnie-api-session') || ''; } catch { /* memory fallback */ }
-  if (!memorySessionId) memorySessionId = crypto.randomUUID();
+  if (!memorySessionId) memorySessionId = createUuid();
   try { sessionStorage.setItem('finnie-api-session', memorySessionId); } catch { /* memory fallback */ }
   return memorySessionId;
 }
 export function resetChatSession() {
   const previous = chatSessionId();
-  memorySessionId = crypto.randomUUID();
+  memorySessionId = createUuid();
   try { sessionStorage.setItem('finnie-api-session', memorySessionId); } catch { /* memory fallback */ }
   return fetch('/api/sessions/' + previous, { method: 'DELETE', signal: AbortSignal.timeout(5000) }).then(response => {
     if (!response.ok) throw new Error('The saved conversation could not be deleted. Try again.');
