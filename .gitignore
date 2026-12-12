@@ -12,3 +12,9 @@ __pycache__/
 # React
 node_modules/
 dist/
+# Test artifacts
+.coverage
+htmlcov/
+
+# Local indexes, API cache and conversation memory
+.data/

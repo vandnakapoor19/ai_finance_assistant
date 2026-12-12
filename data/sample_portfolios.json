@@ -1,0 +1,236 @@
+[
+  {
+    "name": "Balanced",
+    "description": "Illustrative, not a recommended allocation.",
+    "holdings": [
+      {
+        "symbol": "US-INDEX",
+        "value": 5000,
+        "asset_class": "Stocks"
+      },
+      {
+        "symbol": "INTL-INDEX",
+        "value": 2500,
+        "asset_class": "International stocks"
+      },
+      {
+        "symbol": "BOND-INDEX",
+        "value": 2000,
+        "asset_class": "Bonds"
+      },
+      {
+        "symbol": "SAVINGS",
+        "value": 500,
+        "asset_class": "Cash"
+      }
+    ],
+    "data_type": "synthetic test fixture; not a recommended portfolio",
+    "expected": {
+      "total_value": 10000,
+      "holding_count": 4,
+      "lot_count": 4,
+      "cost_basis_known_count": 0,
+      "unrealized_gain_loss": null,
+      "allocation_percent": {
+        "Stocks": 50,
+        "International stocks": 25,
+        "Bonds": 20,
+        "Cash": 5
+      }
+    }
+  },
+  {
+    "name": "Concentrated",
+    "description": "Exercises concentration detection.",
+    "holdings": [
+      {
+        "symbol": "COMPANY-A",
+        "value": 9000,
+        "asset_class": "Stocks"
+      },
+      {
+        "symbol": "CASH",
+        "value": 1000,
+        "asset_class": "Cash"
+      }
+    ],
+    "data_type": "synthetic test fixture; not a recommended portfolio",
+    "expected": {
+      "total_value": 10000,
+      "holding_count": 2,
+      "lot_count": 2,
+      "cost_basis_known_count": 0,
+      "unrealized_gain_loss": null,
+      "allocation_percent": {
+        "Stocks": 90,
+        "Cash": 10
+      }
+    }
+  },
+  {
+    "name": "Cash only",
+    "description": "Exercises a single asset class and unknown cost basis; gain is unavailable, not zero.",
+    "holdings": [
+      {
+        "symbol": "SAVINGS",
+        "value": 10000,
+        "asset_class": "Cash"
+      }
+    ],
+    "data_type": "synthetic test fixture; not a recommended portfolio",
+    "expected": {
+      "total_value": 10000,
+      "holding_count": 1,
+      "lot_count": 1,
+      "cost_basis_known_count": 0,
+      "unrealized_gain_loss": null,
+      "allocation_percent": {
+        "Cash": 100
+      }
+    }
+  },
+  {
+    "name": "Mixed cost basis",
+    "description": "Known and unknown basis across multiple account purposes.",
+    "holdings": [
+      {
+        "symbol": "EQUITY",
+        "value": 6000,
+        "asset_class": "Stocks",
+        "shares": 50,
+        "cost_basis_per_share": 100,
+        "account_type": "brokerage"
+      },
+      {
+        "symbol": "BONDS",
+        "value": 3000,
+        "asset_class": "Bonds",
+        "account_type": "ira"
+      },
+      {
+        "symbol": "CASH",
+        "value": 1000,
+        "asset_class": "Cash",
+        "cost_basis_per_share": 1000,
+        "account_type": "savings"
+      }
+    ],
+    "data_type": "synthetic test fixture; not a recommended portfolio",
+    "expected": {
+      "total_value": 10000,
+      "holding_count": 3,
+      "lot_count": 3,
+      "cost_basis_known_count": 2,
+      "unrealized_gain_loss": 1000,
+      "allocation_percent": {
+        "Stocks": 60,
+        "Bonds": 30,
+        "Cash": 10
+      }
+    }
+  },
+  {
+    "name": "Repeated symbol lots",
+    "description": "Two lots aggregate into one position; gains offset across known-basis lots.",
+    "holdings": [
+      {
+        "symbol": "SAME-FUND",
+        "value": 1500,
+        "asset_class": "Stocks",
+        "shares": 10,
+        "cost_basis_per_share": 100,
+        "acquisition_date": "2020-01-15"
+      },
+      {
+        "symbol": "SAME-FUND",
+        "value": 2500,
+        "asset_class": "Stocks",
+        "shares": 20,
+        "cost_basis_per_share": 150,
+        "acquisition_date": "2021-06-15"
+      },
+      {
+        "symbol": "CASH",
+        "value": 1000,
+        "asset_class": "Cash"
+      }
+    ],
+    "data_type": "synthetic test fixture; not a recommended portfolio",
+    "expected": {
+      "total_value": 5000,
+      "holding_count": 2,
+      "lot_count": 3,
+      "cost_basis_known_count": 2,
+      "unrealized_gain_loss": 0,
+      "allocation_percent": {
+        "Stocks": 80,
+        "Cash": 20
+      }
+    }
+  },
+  {
+    "name": "Alternative assets",
+    "description": "Exercises crypto warnings and precious-metals classification; prices are fictional.",
+    "holdings": [
+      {
+        "symbol": "CRYPTO-SAMPLE",
+        "value": 2000,
+        "asset_class": "Crypto"
+      },
+      {
+        "symbol": "METAL-SAMPLE",
+        "value": 3000,
+        "asset_class": "Precious metals"
+      },
+      {
+        "symbol": "CASH",
+        "value": 5000,
+        "asset_class": "Cash"
+      }
+    ],
+    "data_type": "synthetic test fixture; not a recommended portfolio",
+    "expected": {
+      "total_value": 10000,
+      "holding_count": 3,
+      "lot_count": 3,
+      "cost_basis_known_count": 0,
+      "unrealized_gain_loss": null,
+      "allocation_percent": {
+        "Crypto": 20,
+        "Precious metals": 30,
+        "Cash": 50
+      }
+    }
+  },
+  {
+    "name": "Fractional holding",
+    "description": "Exercises fractional quantities and a small total; no live quote is implied.",
+    "holdings": [
+      {
+        "symbol": "FRACTION",
+        "value": 30,
+        "asset_class": "Stocks",
+        "shares": 0.125,
+        "cost_basis_per_share": 200
+      },
+      {
+        "symbol": "CASH",
+        "value": 70,
+        "asset_class": "Cash",
+        "cost_basis_per_share": 70
+      }
+    ],
+    "data_type": "synthetic test fixture; not a recommended portfolio",
+    "expected": {
+      "total_value": 100,
+      "holding_count": 2,
+      "lot_count": 2,
+      "cost_basis_known_count": 2,
+      "unrealized_gain_loss": 5,
+      "allocation_percent": {
+        "Stocks": 30,
+        "Cash": 70
+      }
+    }
+  }
+]

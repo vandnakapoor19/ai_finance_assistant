@@ -1,4 +1,5 @@
-from src.core.llm_client import client, MODEL
+from src.core.llm_client import generate_answer
+from src.core.knowledge import retrieve, source_context
 
 INSTRUCTIONS = """
 You are Finnie's Finance Q&A Agent.
@@ -19,18 +20,19 @@ Guidelines:
 """
 
 
-def answer_finance_question(question: str) -> str:
-    response = client.responses.create(
-        model=MODEL,
-        instructions=INSTRUCTIONS,
-        input=question,
-        max_output_tokens=700,
-        store=False,
-    )
+def answer_finance_question(
+    question: str,
+    history: list[dict[str, str]],
+) -> str:
+    messages = [
+        *history,
+        {"role": "user", "content": question},
+    ]
 
-    answer = response.output_text.strip()
-
-    if not answer:
-        raise ValueError("The model returned no answer.")
-
+    articles = retrieve(question)
+    instructions = INSTRUCTIONS + "\nDraft educational summaries (not live; not yet human reviewed):\n" + source_context(articles)
+    instructions += "\nGround covered concepts in these summaries. Do not invent citations."
+    answer = generate_answer(instructions, messages)
+    if articles:
+        answer += "\n\nEducational sources:\n" + "\n".join(a["title"] + ": " + a["url"] for a in articles)
     return answer

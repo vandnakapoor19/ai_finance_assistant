@@ -1,0 +1,380 @@
+[
+  {
+    "id": "stocks",
+    "title": "Stocks - FAQs",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "bonds",
+    "title": "Bonds - FAQs",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "corporate",
+    "title": "Corporate Bonds",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "duration",
+    "title": "Duration—What an Interest Rate Hike Could Do to Your Bond Portfolio",
+    "url": "https://syndication.finra.org/content/duration-what-interest-rate-hike-could-do-your-bond-portfolio",
+    "publisher": "FINRA",
+    "checked_on": "2026-11-14",
+    "check_status": "search-index content retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "treasury",
+    "title": "Treasury Bonds",
+    "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bonds/",
+    "publisher": "TreasuryDirect",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "municipal",
+    "title": "Municipal Bonds",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products-0",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "highyield",
+    "title": "High-yield Corporate Bonds",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/high",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "tips",
+    "title": "Treasury Inflation-Protected Securities (TIPS)",
+    "url": "https://www.treasurydirect.gov/marketable-securities/tips/",
+    "publisher": "TreasuryDirect",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "savingsbonds",
+    "title": "Savings Bonds",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/savings",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "etfs",
+    "title": "Exchange-Traded Funds (ETFs)",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-2",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "index",
+    "title": "Index Funds",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-4",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "mutual",
+    "title": "Mutual Funds",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-funds-etfs/mutual-funds",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "expense",
+    "title": "Expense Ratio",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/expense-ratio",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "targetdate",
+    "title": "Target Date Funds",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-6",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "leveraged",
+    "title": "Updated Investor Bulletin: Leveraged and Inverse ETFs",
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "moneymarket",
+    "title": "Money Market Funds",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-5",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "savings",
+    "title": "Should I get a checking account that pays interest?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/should-i-get-a-checking-account-that-pays-interest-en-925/",
+    "publisher": "CFPB",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "cd",
+    "title": "Certificates of Deposit (CDs)",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/certificates-deposit-cds",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "emergency",
+    "title": "An essential guide to building an emergency fund",
+    "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+    "publisher": "CFPB",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "insurance",
+    "title": "Your Insured Deposits",
+    "url": "https://www.fdic.gov/resources/deposit-insurance/brochures/insured-deposits",
+    "publisher": "FDIC",
+    "checked_on": "2026-11-14",
+    "check_status": "search-index content retrieved; direct browser fetch returned 403",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "budget",
+    "title": "Figure Out Your Finances",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/figure-out-your-finances",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "compound",
+    "title": "Compound Interest",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/compound-interest",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "inflation",
+    "title": "Consumer Price Index Frequently Asked Questions",
+    "url": "https://www.bls.gov/cpi/questions-and-answers.htm",
+    "publisher": "Bureau of Labor Statistics",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "risk",
+    "title": "What is Risk?",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "return",
+    "title": "Key Concepts: Return and Rate of Return",
+    "url": "https://syndication.finra.org/content/key-concepts-return-and-rate-return",
+    "publisher": "FINRA",
+    "checked_on": "2026-11-14",
+    "check_status": "search-index content retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "allocation",
+    "title": "Asset Allocation and Diversification",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "averaging",
+    "title": "Dollar Cost Averaging",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/dollar-cost-averaging",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "goals",
+    "title": "Define Your Goals",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/define-your-goals",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "ira",
+    "title": "Traditional and Roth IRAs",
+    "url": "https://www.irs.gov/retirement-plans/traditional-and-roth-iras",
+    "publisher": "IRS",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "vesting",
+    "title": "Retirement topics - Vesting",
+    "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-vesting",
+    "publisher": "IRS",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "gains",
+    "title": "Topic no. 409, Capital gains and losses",
+    "url": "https://www.irs.gov/taxtopics/tc409",
+    "publisher": "IRS",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "basis",
+    "title": "Topic no. 703, Basis of assets",
+    "url": "https://www.irs.gov/taxtopics/tc703",
+    "publisher": "IRS",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "taxaccounts",
+    "title": "Tax-Advantaged Accounts",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/tax-advantaged-accounts",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "fees",
+    "title": "Understanding Fees",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/understanding-fees",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "orders",
+    "title": "Types of Orders",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "brokerage",
+    "title": "Brokerage Accounts",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/brokerage-accounts",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "advisory",
+    "title": "Advisory Accounts",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/advisory-accounts",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "international",
+    "title": "International Investing",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/international-investing",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "reit",
+    "title": "Real Estate Investment Trusts (REITs)",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/real-estate-investment-trusts-reits",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "crypto",
+    "title": "Crypto Assets",
+    "url": "https://www.investor.gov/additional-resources/spotlight/crypto-assets",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "fraud",
+    "title": "How to Avoid Fraud",
+    "url": "https://www.investor.gov/protect-your-investments/fraud/how-avoid-fraud",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  },
+  {
+    "id": "debt",
+    "title": "Pay Off Credit Cards or Other High Interest Debt",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/pay-credit-cards-or-other-high-interest",
+    "publisher": "Investor.gov",
+    "checked_on": "2026-11-14",
+    "check_status": "page retrieved",
+    "check_scope": "Reference title, accessibility and topic relevance; not publisher approval of local teaching text."
+  }
+]

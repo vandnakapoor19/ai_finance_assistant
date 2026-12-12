@@ -1,0 +1,676 @@
+[
+  {
+    "term": "Stocks",
+    "definition": "A stock represents an ownership interest in a company.",
+    "category": "stocks",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+    "article_id": "edu-001",
+    "source_ids": [
+      "stocks"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Common and preferred shares",
+    "definition": "Equity classes with different voting, dividend, and payment-priority rights; a preferred claim does not guarantee dividends or repayment.",
+    "category": "stocks",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+    "article_id": "edu-002",
+    "source_ids": [
+      "stocks"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Dividends",
+    "definition": "A dividend is a distribution a company makes to shareholders.",
+    "category": "stocks",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+    "article_id": "edu-003",
+    "source_ids": [
+      "stocks"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Market capitalization",
+    "definition": "Market capitalization is a company's share price multiplied by its outstanding shares.",
+    "category": "stocks",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+    "article_id": "edu-004",
+    "source_ids": [
+      "stocks"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Stock splits",
+    "definition": "A stock split changes the number of shares and the price per share proportionally.",
+    "category": "stocks",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+    "article_id": "edu-005",
+    "source_ids": [
+      "stocks"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Price versus value",
+    "definition": "Price is the amount paid per unit; estimated value is an assessment of economic worth using assumptions about assets, cash flows, and uncertainty.",
+    "category": "stocks",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+    "article_id": "edu-006",
+    "source_ids": [
+      "stocks"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Bonds",
+    "definition": "A bond is a loan from an investor to an issuer.",
+    "category": "bonds",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+    "article_id": "edu-007",
+    "source_ids": [
+      "bonds"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Bond prices and interest rates",
+    "definition": "Existing fixed-rate bond prices generally move opposite to market interest rates.",
+    "category": "bonds",
+    "url": "https://syndication.finra.org/content/duration-what-interest-rate-hike-could-do-your-bond-portfolio",
+    "article_id": "edu-008",
+    "source_ids": [
+      "duration",
+      "bonds"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Bond duration",
+    "definition": "Duration estimates a bond's sensitivity to changes in interest rates.",
+    "category": "bonds",
+    "url": "https://syndication.finra.org/content/duration-what-interest-rate-hike-could-do-your-bond-portfolio",
+    "article_id": "edu-009",
+    "source_ids": [
+      "duration",
+      "bonds"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Credit risk",
+    "definition": "Credit risk is the possibility that a borrower fails to make promised payments.",
+    "category": "bonds",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products",
+    "article_id": "edu-010",
+    "source_ids": [
+      "corporate"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Treasury securities",
+    "definition": "Treasury securities are debt obligations of the United States government.",
+    "category": "bonds",
+    "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bonds/",
+    "article_id": "edu-011",
+    "source_ids": [
+      "treasury"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Municipal bonds",
+    "definition": "Municipal bonds finance state or local government activities and related projects.",
+    "category": "bonds",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products-0",
+    "article_id": "edu-012",
+    "source_ids": [
+      "municipal"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "High-yield bonds",
+    "definition": "High-yield bonds are debt securities with elevated credit risk relative to investment-grade debt.",
+    "category": "bonds",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/high",
+    "article_id": "edu-013",
+    "source_ids": [
+      "highyield"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Inflation-protected bonds",
+    "definition": "Inflation-protected Treasury principal adjusts with changes in a specified consumer price index.",
+    "category": "bonds",
+    "url": "https://www.treasurydirect.gov/marketable-securities/tips/",
+    "article_id": "edu-014",
+    "source_ids": [
+      "tips"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Savings bonds",
+    "definition": "Savings bonds are government savings products with specific purchase, redemption, and interest rules.",
+    "category": "bonds",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/savings",
+    "article_id": "edu-015",
+    "source_ids": [
+      "savingsbonds"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "ETFs",
+    "definition": "An exchange-traded fund pools assets and has shares that trade on an exchange.",
+    "category": "etfs",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-2",
+    "article_id": "edu-016",
+    "source_ids": [
+      "etfs"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Index funds",
+    "definition": "An index fund seeks to track a specified market index.",
+    "category": "etfs",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-4",
+    "article_id": "edu-017",
+    "source_ids": [
+      "index"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Mutual funds",
+    "definition": "A mutual fund pools investor money under a defined investment objective.",
+    "category": "etfs",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-funds-etfs/mutual-funds",
+    "article_id": "edu-018",
+    "source_ids": [
+      "mutual"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Expense ratios",
+    "definition": "An expense ratio expresses annual fund operating expenses as a percentage of fund assets.",
+    "category": "etfs",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/expense-ratio",
+    "article_id": "edu-019",
+    "source_ids": [
+      "expense"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "ETF bid-ask spreads",
+    "definition": "A bid-ask spread is the gap between the price buyers offer and sellers ask.",
+    "category": "etfs",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-2",
+    "article_id": "edu-020",
+    "source_ids": [
+      "etfs"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Tracking difference",
+    "definition": "Tracking difference is the gap between a fund's return and the return of its benchmark over a period.",
+    "category": "etfs",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-4",
+    "article_id": "edu-021",
+    "source_ids": [
+      "index"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Target-date funds",
+    "definition": "A target-date fund changes its asset mix along a planned glide path associated with a target year.",
+    "category": "etfs",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-6",
+    "article_id": "edu-022",
+    "source_ids": [
+      "targetdate"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Leveraged and inverse funds",
+    "definition": "Leveraged and inverse funds often target a multiple or opposite of a benchmark's daily return.",
+    "category": "etfs",
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec",
+    "article_id": "edu-023",
+    "source_ids": [
+      "leveraged"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Money market funds",
+    "definition": "A money market fund invests in short-term instruments under its investment mandate.",
+    "category": "cash",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-5",
+    "article_id": "edu-024",
+    "source_ids": [
+      "moneymarket"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Savings accounts",
+    "definition": "A savings account holds bank or credit union deposits and typically pays a variable interest rate.",
+    "category": "cash",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/should-i-get-a-checking-account-that-pays-interest-en-925/",
+    "article_id": "edu-025",
+    "source_ids": [
+      "savings"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Certificates of deposit",
+    "definition": "A certificate of deposit generally exchanges access to money for a stated term and interest arrangement.",
+    "category": "cash",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/certificates-deposit-cds",
+    "article_id": "edu-026",
+    "source_ids": [
+      "cd"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Emergency savings",
+    "definition": "An emergency fund is money set aside for unplanned expenses or interruptions in income.",
+    "category": "cash",
+    "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+    "article_id": "edu-027",
+    "source_ids": [
+      "emergency"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Deposit insurance",
+    "definition": "Deposit insurance protects eligible deposits subject to the institution, ownership category, and applicable limits.",
+    "category": "cash",
+    "url": "https://www.fdic.gov/resources/deposit-insurance/brochures/insured-deposits",
+    "article_id": "edu-028",
+    "source_ids": [
+      "insurance"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Budgeting",
+    "definition": "A budget compares income with spending and planned saving over a defined period.",
+    "category": "basics",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/figure-out-your-finances",
+    "article_id": "edu-029",
+    "source_ids": [
+      "budget"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Compound growth",
+    "definition": "Compound growth means returns or interest can earn further returns over time.",
+    "category": "basics",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/compound-interest",
+    "article_id": "edu-030",
+    "source_ids": [
+      "compound"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Simple and compound interest",
+    "definition": "Simple interest is calculated on original principal; compound interest also applies to accumulated interest under the stated compounding convention.",
+    "category": "basics",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/compound-interest",
+    "article_id": "edu-031",
+    "source_ids": [
+      "compound"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Inflation",
+    "definition": "Inflation is a rise in the general price level over time.",
+    "category": "basics",
+    "url": "https://www.bls.gov/cpi/questions-and-answers.htm",
+    "article_id": "edu-032",
+    "source_ids": [
+      "inflation"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Risk and return",
+    "definition": "Investment risk includes the possibility of losing money or failing to meet a goal.",
+    "category": "basics",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk",
+    "article_id": "edu-033",
+    "source_ids": [
+      "risk"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Total return",
+    "definition": "Total return includes both changes in investment price and income received over a period.",
+    "category": "basics",
+    "url": "https://syndication.finra.org/content/key-concepts-return-and-rate-return",
+    "article_id": "edu-034",
+    "source_ids": [
+      "return"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Asset allocation",
+    "definition": "Asset allocation divides a portfolio among categories such as stocks, bonds, and cash.",
+    "category": "portfolio",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+    "article_id": "edu-035",
+    "source_ids": [
+      "allocation"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Diversification",
+    "definition": "Diversification spreads exposure across investments, issuers, sectors, or markets.",
+    "category": "portfolio",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+    "article_id": "edu-036",
+    "source_ids": [
+      "allocation"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Rebalancing",
+    "definition": "Rebalancing moves a portfolio toward a chosen target allocation after contributions or market changes alter weights.",
+    "category": "portfolio",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+    "article_id": "edu-037",
+    "source_ids": [
+      "allocation"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Concentration risk",
+    "definition": "Concentration risk arises when a large share of a portfolio depends on one position or related exposures.",
+    "category": "portfolio",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+    "article_id": "edu-038",
+    "source_ids": [
+      "allocation"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Fund overlap",
+    "definition": "Fund overlap occurs when separate funds hold some of the same investments.",
+    "category": "portfolio",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+    "article_id": "edu-039",
+    "source_ids": [
+      "allocation"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Volatility",
+    "definition": "Volatility describes variation in investment returns or prices over time.",
+    "category": "portfolio",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk",
+    "article_id": "edu-040",
+    "source_ids": [
+      "risk"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Liquidity",
+    "definition": "Liquidity is the ability to convert an asset into cash without a large delay or price concession.",
+    "category": "portfolio",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk",
+    "article_id": "edu-041",
+    "source_ids": [
+      "risk"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Correlation",
+    "definition": "Correlation measures how two series have moved together over a specified sample.",
+    "category": "portfolio",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+    "article_id": "edu-042",
+    "source_ids": [
+      "allocation"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Dollar-cost averaging",
+    "definition": "Dollar-cost averaging invests amounts at regular intervals rather than investing everything at one time.",
+    "category": "portfolio",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/dollar-cost-averaging",
+    "article_id": "edu-043",
+    "source_ids": [
+      "averaging"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Time horizons",
+    "definition": "A time horizon is the period before money is expected to be needed.",
+    "category": "goals",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/define-your-goals",
+    "article_id": "edu-044",
+    "source_ids": [
+      "goals"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Setting savings goals",
+    "definition": "A savings goal connects a target amount with a deadline, current balance, and planned contributions.",
+    "category": "goals",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/define-your-goals",
+    "article_id": "edu-045",
+    "source_ids": [
+      "goals"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Projection assumptions",
+    "definition": "Explicit inputs, such as growth rate, contribution timing, inflation, and fees, used to calculate an illustrative scenario rather than predict actual results.",
+    "category": "goals",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/compound-interest",
+    "article_id": "edu-046",
+    "source_ids": [
+      "compound"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Retirement accounts",
+    "definition": "A retirement account is an account structure with rules about contributions, withdrawals, and taxation.",
+    "category": "retirement",
+    "url": "https://www.irs.gov/retirement-plans/traditional-and-roth-iras",
+    "article_id": "edu-047",
+    "source_ids": [
+      "ira"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Traditional and Roth accounts",
+    "definition": "Retirement account tax arrangements: qualifying traditional contributions may be deductible, while Roth contributions are after-tax and qualified Roth withdrawals are tax-free under applicable rules.",
+    "category": "retirement",
+    "url": "https://www.irs.gov/retirement-plans/traditional-and-roth-iras",
+    "article_id": "edu-048",
+    "source_ids": [
+      "ira"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Employer matching",
+    "definition": "An employer contribution determined by a workplace retirement plan formula, often linked to employee contributions and subject to eligibility and vesting rules.",
+    "category": "retirement",
+    "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-vesting",
+    "article_id": "edu-049",
+    "source_ids": [
+      "vesting"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Capital gains and losses",
+    "definition": "A capital gain or loss generally arises when a capital asset is disposed of for an amount different from its adjusted basis.",
+    "category": "tax",
+    "url": "https://www.irs.gov/taxtopics/tc409",
+    "article_id": "edu-050",
+    "source_ids": [
+      "gains"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Cost basis",
+    "definition": "Cost basis is a starting measure used to determine gain or loss, subject to adjustments under applicable rules.",
+    "category": "tax",
+    "url": "https://www.irs.gov/taxtopics/tc703",
+    "article_id": "edu-051",
+    "source_ids": [
+      "basis"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Tax-advantaged accounts",
+    "definition": "Accounts with special tax treatment, such as deferral or qualified tax-free withdrawals, subject to purpose, eligibility, contribution, and distribution rules.",
+    "category": "tax",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/tax-advantaged-accounts",
+    "article_id": "edu-052",
+    "source_ids": [
+      "taxaccounts"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Investment fees",
+    "definition": "Investment fees can include advice charges, fund operating expenses, trading costs, account fees, and product-specific charges.",
+    "category": "basics",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/understanding-fees",
+    "article_id": "edu-053",
+    "source_ids": [
+      "fees"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Market and limit orders",
+    "definition": "A market order prioritizes execution at an available price, which may differ from a displayed quote.",
+    "category": "markets",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders",
+    "article_id": "edu-054",
+    "source_ids": [
+      "orders"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Brokerage and advisory accounts",
+    "definition": "A brokerage account supports holding and transacting in investments under an agreement with a broker.",
+    "category": "markets",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/brokerage-accounts",
+    "article_id": "edu-055",
+    "source_ids": [
+      "brokerage",
+      "advisory"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "International investing",
+    "definition": "International investing adds exposure to businesses and markets outside an investor's home country.",
+    "category": "portfolio",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/international-investing",
+    "article_id": "edu-056",
+    "source_ids": [
+      "international"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Real estate investment trusts",
+    "definition": "A real estate investment trust holds or finances real-estate-related assets under its structure.",
+    "category": "alternatives",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/real-estate-investment-trusts-reits",
+    "article_id": "edu-057",
+    "source_ids": [
+      "reit"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Crypto assets",
+    "definition": "Crypto-related assets can expose investors to sharp price movements, operational failures, custody problems, and fraud.",
+    "category": "alternatives",
+    "url": "https://www.investor.gov/additional-resources/spotlight/crypto-assets",
+    "article_id": "edu-058",
+    "source_ids": [
+      "crypto"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Investment fraud warning signs",
+    "definition": "Investment fraud often uses pressure, promised high returns, false credentials, or claims of little risk.",
+    "category": "basics",
+    "url": "https://www.investor.gov/protect-your-investments/fraud/how-avoid-fraud",
+    "article_id": "edu-059",
+    "source_ids": [
+      "fraud"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Debt and interest costs",
+    "definition": "Debt repayment has an interest cost and a payment schedule that affect cash flow.",
+    "category": "basics",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/pay-credit-cards-or-other-high-interest",
+    "article_id": "edu-060",
+    "source_ids": [
+      "debt"
+    ],
+    "updated_on": "2026-11-14"
+  },
+  {
+    "term": "Finance",
+    "definition": "The management of money, including decisions about earning, spending, saving, borrowing, investing, and funding future needs.",
+    "category": "basics",
+    "article_id": "edu-061",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/figure-out-your-finances",
+    "source_ids": [
+      "budget"
+    ],
+    "updated_on": "2026-11-15"
+  }
+]

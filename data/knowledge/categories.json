@@ -1,0 +1,140 @@
+[
+  {
+    "id": "alternatives",
+    "title": "Alternatives",
+    "article_count": 2,
+    "article_ids": [
+      "edu-057",
+      "edu-058"
+    ]
+  },
+  {
+    "id": "basics",
+    "title": "Basics",
+    "article_count": 10,
+    "article_ids": [
+      "edu-029",
+      "edu-030",
+      "edu-031",
+      "edu-032",
+      "edu-033",
+      "edu-034",
+      "edu-053",
+      "edu-059",
+      "edu-060",
+      "edu-061"
+    ]
+  },
+  {
+    "id": "bonds",
+    "title": "Bonds",
+    "article_count": 9,
+    "article_ids": [
+      "edu-007",
+      "edu-008",
+      "edu-009",
+      "edu-010",
+      "edu-011",
+      "edu-012",
+      "edu-013",
+      "edu-014",
+      "edu-015"
+    ]
+  },
+  {
+    "id": "cash",
+    "title": "Cash",
+    "article_count": 5,
+    "article_ids": [
+      "edu-024",
+      "edu-025",
+      "edu-026",
+      "edu-027",
+      "edu-028"
+    ]
+  },
+  {
+    "id": "etfs",
+    "title": "Etfs",
+    "article_count": 8,
+    "article_ids": [
+      "edu-016",
+      "edu-017",
+      "edu-018",
+      "edu-019",
+      "edu-020",
+      "edu-021",
+      "edu-022",
+      "edu-023"
+    ]
+  },
+  {
+    "id": "goals",
+    "title": "Goals",
+    "article_count": 3,
+    "article_ids": [
+      "edu-044",
+      "edu-045",
+      "edu-046"
+    ]
+  },
+  {
+    "id": "markets",
+    "title": "Markets",
+    "article_count": 2,
+    "article_ids": [
+      "edu-054",
+      "edu-055"
+    ]
+  },
+  {
+    "id": "portfolio",
+    "title": "Portfolio",
+    "article_count": 10,
+    "article_ids": [
+      "edu-035",
+      "edu-036",
+      "edu-037",
+      "edu-038",
+      "edu-039",
+      "edu-040",
+      "edu-041",
+      "edu-042",
+      "edu-043",
+      "edu-056"
+    ]
+  },
+  {
+    "id": "retirement",
+    "title": "Retirement",
+    "article_count": 3,
+    "article_ids": [
+      "edu-047",
+      "edu-048",
+      "edu-049"
+    ]
+  },
+  {
+    "id": "stocks",
+    "title": "Stocks",
+    "article_count": 6,
+    "article_ids": [
+      "edu-001",
+      "edu-002",
+      "edu-003",
+      "edu-004",
+      "edu-005",
+      "edu-006"
+    ]
+  },
+  {
+    "id": "tax",
+    "title": "Tax",
+    "article_count": 3,
+    "article_ids": [
+      "edu-050",
+      "edu-051",
+      "edu-052"
+    ]
+  }
+]

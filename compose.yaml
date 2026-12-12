@@ -1,0 +1,43 @@
+name: finnie
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-mini}
+      ALPHA_VANTAGE_API_KEY: ${ALPHA_VANTAGE_API_KEY:-}
+      ALPHA_VANTAGE_DAILY_BUDGET: ${ALPHA_VANTAGE_DAILY_BUDGET:-25}
+      FINNIE_DATA_DIR: /app/.data
+      RAG_EMBEDDING_BACKEND: tfidf
+    volumes:
+      - finnie-data:/app/.data
+    expose:
+      - "8000"
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  web:
+    build:
+      context: .
+      dockerfile: docker/frontend.Dockerfile
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "${FINNIE_BIND_ADDRESS:-127.0.0.1}:${FINNIE_HTTP_PORT:-8080}:8080"
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  finnie-data:

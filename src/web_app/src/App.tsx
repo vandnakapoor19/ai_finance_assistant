@@ -1,15 +1,23 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { FormEvent } from 'react';
 import { askFinanceQuestion } from './services/financeApi';
+import type { Holding } from './services/financeApi';
+import Portfolio from './services/Portfolio';
+import SpecialistPanel from './services/SpecialistPanel';
+import { resetChatSession } from './services/specialistApi';
+import SidebarIcon from './services/SidebarIcon';
+import MessageText from './services/MessageText';
+import { concepts } from './services/concepts';
 import './App.css';
 
 const agents = [
-  { id: 'finance', name: 'Finance Q&A', icon: '☷' },
-  { id: 'portfolio', name: 'Portfolio Analysis', icon: '◷' },
-  { id: 'market', name: 'Market Analysis', icon: '↗' },
-  { id: 'goals', name: 'Goal Planning', icon: '⚑' },
-  { id: 'news', name: 'News Synthesizer', icon: '▤' },
-  { id: 'tax', name: 'Tax Education', icon: '▥' },
+  { id: 'finance', name: 'Finance Q&A' },
+  { id: 'portfolio', name: 'Portfolio Analysis' },
+  { id: 'market', name: 'Market Analysis' },
+  { id: 'goals', name: 'Goal Planning' },
+  { id: 'news', name: 'News Synthesizer' },
+  { id: 'tax', name: 'Tax Education' },
+  { id: 'knowledge', name: 'Learning Library' },
 ];
 
 type Message = {
@@ -17,14 +25,50 @@ type Message = {
   text: string;
   agent: string;
   role: 'user' | 'assistant';
+  portfolioContext?: boolean;
 };
 
 function App() {
+  const [sessionQuestions, setSessionQuestions] = useState(0);
+  const [openedSources, setOpenedSources] = useState<string[]>([]);
+  const [exploredConcepts, setExploredConcepts] = useState<string[]>([]);
+  const [activeConcept, setActiveConcept] = useState<string>();
+  function trackSource(url: string) {
+    setOpenedSources(previous => previous.includes(url) ? previous : [...previous, url]);
+  }
+  const concept = concepts.find(item => item.name === activeConcept);
+  const [holdings, setHoldings] = useState<Holding[]>([]);
+  const [portfolioReset, setPortfolioReset] = useState(0);
+  const [usePortfolio, setUsePortfolio] = useState(true);
+  const [autoRoute, setAutoRoute] = useState(false);
+  const [remember, setRemember] = useState(false);
   const [activeAgent, setActiveAgent] = useState(agents[0].id);
   const [question, setQuestion] = useState('');
-  const [messages, setMessages] = useState<Message[]>([]);
   const [isLoading, setIsLoading] = useState(false);
- const [error, setError] = useState('');
+  const [error, setError] = useState('');
+  const [messages, setMessages] = useState<Message[]>(() => {
+  try {
+    const saved = localStorage.getItem('finnie-current-chat');
+    const parsed = saved ? JSON.parse(saved) : [];
+    return Array.isArray(parsed) ? parsed.filter((m): m is Message =>
+      m && typeof m.id === 'string' && typeof m.text === 'string' &&
+      typeof m.agent === 'string' && m.agent !== 'Portfolio Analysis' && !m.portfolioContext && (m.role === 'user' || m.role === 'assistant')) : [];
+    } catch {
+      return [];
+    }
+  });
+
+  useEffect(() => {
+  try {
+    if (messages.length === 0) {
+      localStorage.removeItem('finnie-current-chat');
+    } else {
+      localStorage.setItem('finnie-current-chat', JSON.stringify(messages.filter(message => message.agent !== 'Portfolio Analysis' && !message.portfolioContext)));
+    }
+  } catch {
+      // The chat still works if browser storage is unavailable.
+    }
+  }, [messages]);
 
   const selectedAgent =
     agents.find((agent) => agent.id === activeAgent) ?? agents[0];
@@ -32,7 +76,12 @@ function App() {
  function startConversation() {
   if (isLoading) return;
 
+  void resetChatSession().catch(error => setError(error.message));
   setMessages([]);
+  setSessionQuestions(0); setOpenedSources([]); setExploredConcepts([]); setActiveConcept(undefined);
+  setUsePortfolio(true);
+  setHoldings([]);
+  setPortfolioReset(value => value + 1);
   setQuestion('');
   setError('');
 }
@@ -44,11 +93,9 @@ function App() {
 
   if (!text || isLoading) return;
 
-  if (activeAgent !== 'finance') {
-    setError('Select Finance Q&A to ask a question.');
-    return;
-  }
-
+  if (activeAgent !== 'finance') return;
+  const attachPortfolio = usePortfolio && holdings.length > 0;
+  const agentName = selectedAgent.name;
   setError('');
   setIsLoading(true);
   setQuestion('');
@@ -58,21 +105,31 @@ function App() {
     {
       id: crypto.randomUUID(),
       text,
-      agent: 'Finance Q&A',
+      agent: agentName,
       role: 'user',
+      portfolioContext: attachPortfolio,
     },
   ]);
 
   try {
-    const answer = await askFinanceQuestion(text);
+    const history = messages
+    .filter((message) => message.agent === agentName && Boolean(message.portfolioContext) === attachPortfolio)
+    .slice(-12)
+    .map((message) => ({
+      role: message.role,
+      content: message.text,
+    }));
+    const answer = await askFinanceQuestion(text, history, attachPortfolio ? holdings : undefined, autoRoute, remember);
 
+    setSessionQuestions(value => value + 1);
     setMessages((previous) => [
       ...previous,
       {
         id: crypto.randomUUID(),
         text: answer,
-        agent: 'Finance Q&A',
+        agent: agentName,
         role: 'assistant',
+        portfolioContext: attachPortfolio,
       },
     ]);
   } catch (error: unknown) {
@@ -81,6 +138,7 @@ function App() {
         ? error.message
         : 'Unable to connect to the backend.',
     );
+    setMessages(previous => previous.slice(0, -1));
     setQuestion(text);
   } finally {
     setIsLoading(false);
@@ -91,7 +149,7 @@ function App() {
     <div className="app-shell">
       <aside className="sidebar">
         <a className="brand" href="/" aria-label="Finnie home">
-          <span className="brand-mark">✧</span>
+          <span className="brand-mark">F</span>
           <span>finnie</span>
           <small>AI</small>
         </a>
@@ -101,7 +159,7 @@ function App() {
           type="button"
           onClick={startConversation}
         >
-          <span aria-hidden="true">＋</span>
+          <span aria-hidden="true"><SidebarIcon name="plus" /></span>
           New conversation
         </button>
 
@@ -114,16 +172,31 @@ function App() {
                 activeAgent === agent.id ? 'active' : ''
               }`}
               aria-pressed={activeAgent === agent.id}
-              onClick={() => setActiveAgent(agent.id)}
+              disabled={isLoading}
+              onClick={() => { setActiveAgent(agent.id); setError(''); setQuestion(''); }}
             >
               <span className="agent-icon" aria-hidden="true">
-                {agent.icon}
+                <SidebarIcon name={agent.id} />
               </span>
               {agent.name}
             </button>
           ))}
         </nav>
 
+        <section className="session-panel" aria-label="Your session">
+          <h2>Your session</h2>
+          <div className="session-stats"><div>Questions<strong>{sessionQuestions}</strong></div><div>Sources opened<strong>{openedSources.length}</strong></div></div>
+          <h3>Explore concepts</h3>
+          <div className="concept-buttons">{concepts.map(item => <button type="button" key={item.name}
+            aria-pressed={activeConcept === item.name} onClick={() => {
+              setActiveConcept(item.name); setExploredConcepts(previous => previous.includes(item.name) ? previous : [...previous, item.name]);
+              setSessionQuestions(value => value + 1);
+            }}>{item.name}</button>)}</div>
+          {concept && <article className="concept-card" aria-live="polite"><h3>{concept.name}</h3><p>{concept.text}</p>
+            <a href={concept.url} target="_blank" rel="noopener noreferrer" onClick={() => trackSource(concept.url)}>Source: {concept.publisher}</a>
+          </article>}
+          <h3>Concepts explored</h3><p>{exploredConcepts.length ? exploredConcepts.join(', ') : 'Choose a concept to get started.'}</p>
+        </section>
         <section className="conversation-history">
           <h2>Your conversations</h2>
           <p>Your conversations will appear here.</p>
@@ -131,10 +204,10 @@ function App() {
 
         <div className="sidebar-bottom">
           <section className="learning-card">
-            <span className="leaf-icon" aria-hidden="true">♧</span>
+            <span className="leaf-icon" aria-hidden="true"><SidebarIcon name="leaf" /></span>
             <h2>A little learning, every day.</h2>
             <p>
-              There’s no rush. Build your confidence at your own pace.
+              There's no rush. Build your confidence at your own pace.
             </p>
           </section>
 
@@ -161,7 +234,7 @@ function App() {
         </header>
 
         <main className="main-content">
-          <section className="welcome-section">
+          <section className={`welcome-section ${activeAgent === 'portfolio' ? 'portfolio-welcome' : ''}`}>
             <div className="welcome-copy">
               <p className="eyebrow">Welcome back, Vandna</p>
               <h1>What do you want to learn today?</h1>
@@ -219,25 +292,37 @@ function App() {
             </div>
           </section>
 
+          <div hidden={activeAgent !== 'portfolio'}><Portfolio key={portfolioReset}
+            onChange={setHoldings}
+            disabled={isLoading}
+            onAsk={() => { setUsePortfolio(true); setActiveAgent('finance'); setError(''); setQuestion(''); }}
+            onExplained={() => setSessionQuestions(value => value + 1)} onSourceOpen={trackSource} /></div>
+          {!['finance', 'portfolio'].includes(activeAgent) && <SpecialistPanel key={activeAgent + portfolioReset} agent={activeAgent} onSourceOpen={trackSource} />}
+          {activeAgent === 'finance' && <>
+          <div className="chat-options"><label><input type="checkbox" checked={autoRoute} disabled={isLoading} onChange={e => setAutoRoute(e.target.checked)} /> Let Finnie choose specialists</label><label><input type="checkbox" checked={remember} disabled={isLoading} onChange={e => setRemember(e.target.checked)} /> Remember locally for 7 days (without holdings)</label></div>
+          {holdings.length > 0 && <label className="portfolio-context-toggle">
+            <input type="checkbox" checked={usePortfolio} disabled={isLoading} onChange={event => setUsePortfolio(event.target.checked)} />
+            Include my current portfolio ({holdings.length} holdings) ? both agents contribute
+          </label>}
          <section
   className="message-list"
   aria-label="Conversation"
   aria-live="polite"
 >
-  {messages.map((message) => (
+  {messages.filter(message => message.agent === selectedAgent.name).map((message) => (
     <article
       key={message.id}
       className={`message-card ${message.role}`}
     >
       <span className="message-agent">
-        {message.role === 'user' ? 'You' : 'Finnie · Finance Q&A'}
+        {message.role === 'user' ? 'You' : `Finnie / ${message.agent}`}
       </span>
 
-      <p>{message.text}</p>
+      <MessageText text={message.text} onSourceOpen={trackSource} />
     </article>
   ))}
 
-  {isLoading && <p role="status">Finnie is thinking…</p>}
+  {isLoading && <p role="status">Finnie is thinking...</p>}
 </section>
 
 {error && (
@@ -246,7 +331,7 @@ function App() {
   </p>
 )}
           <form className="question-form" onSubmit={handleSubmit}>
-            <span className="input-mark" aria-hidden="true">✧</span>
+            <span className="input-mark" aria-hidden="true">F</span>
 
             <label className="sr-only" htmlFor="question">
               Ask {selectedAgent.name}
@@ -256,7 +341,7 @@ function App() {
               id="question"
               value={question}
               onChange={(event) => setQuestion(event.target.value)}
-              placeholder="What would you like to understand about money?"
+              placeholder={usePortfolio && holdings.length ? 'Ask about your portfolio or a financial concept...' : 'What would you like to understand about money?'}
               maxLength={4000}
             />
 
@@ -266,12 +351,14 @@ function App() {
               disabled={isLoading || !question.trim()}
               aria-label={`Send question to ${selectedAgent.name}`}
             >
-              ↑
+              &uarr;
             </button>
           </form>
+          {usePortfolio && holdings.length > 0 && <p className="education-note">Finance Q&A explains the concepts; Portfolio Analysis applies them to your current holdings. Portfolio Q&A stays in memory until reload.</p>}
+          </>}
 
           <p className="education-note">
-            ♡ &nbsp; Here to help you learn, not to give financial advice.
+            Here to help you learn, not to give financial advice.
             AI can make mistakes.
           </p>
         </main>
